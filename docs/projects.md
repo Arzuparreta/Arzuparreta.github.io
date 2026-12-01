@@ -45,8 +45,11 @@ personal. Hacer la actualización completa para ambos, conservando orden, enlace
    esa rama. Las rutas de la tabla son puntos de partida, no rutas inmutables.
    Comparar el historial de las capturas candidatas y su uso en la documentación actual;
    no elegir por la fecha de modificación del checkout ni por capturas de pruebas.
-5. Preferir una captura oficial de escritorio que muestre la aplicación real:
-   biblioteca de Soundsible y nueva pestaña de Fly son las vistas actuales.
+5. Preferir una captura oficial de escritorio que muestre la aplicación real.
+   Soundsible: `docs/images/screenshots/dark/desktop-now-playing.webp`, la biblioteca
+   con el reproductor acoplado a la derecha. Es una de las capturas que Soundsible
+   regenera en cada release (`scripts/refresh_showcase.sh`), y su flujo de release
+   actualiza esta copia. Fly: la nueva pestaña.
    Si hay varias, priorizar la más reciente y representativa, con texto legible y
    sin información privada. Inspeccionar visualmente el archivo antes de incorporarlo.
    No sustituirla por un social card, una web promocional o una imagen generada.
