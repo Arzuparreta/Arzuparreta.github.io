@@ -140,7 +140,11 @@
   document.querySelectorAll(".screenshot-trigger").forEach(function (button) {
     button.addEventListener("click", function () {
       opener = button;
-      var image = button.querySelector("img");
+      var imgs = button.querySelectorAll("img");
+      var image = imgs[0];
+      for (var i = 0; i < imgs.length; i++) {
+        if (getComputedStyle(imgs[i]).display !== "none") { image = imgs[i]; break; }
+      }
       var enlarged = viewer.querySelector(".viewer-image");
       enlarged.src = image.src;
       enlarged.alt = image.alt;

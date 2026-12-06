@@ -121,6 +121,19 @@ a { color: inherit; text-decoration: none; }
 :root[data-theme="light"] .icon-moon { display: block; }
 :root[data-theme="light"] .icon-sun  { display: none; }
 
+/* Capturas/demos con variante clara y oscura según el tema activo. */
+.screenshot-dark { display: none; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .screenshot-light { display: none; }
+  :root:not([data-theme="light"]) .screenshot-dark  { display: block; }
+}
+
+:root[data-theme="dark"] .screenshot-light { display: none; }
+:root[data-theme="dark"] .screenshot-dark  { display: block; }
+:root[data-theme="light"] .screenshot-light { display: block; }
+:root[data-theme="light"] .screenshot-dark  { display: none; }
+
 /* ── Identidad ────────────────────────────────────────────────────────── */
 
 /* La reserva de espacio en .page es constante: compactar no mueve el scroll. */
