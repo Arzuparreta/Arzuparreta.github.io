@@ -7,7 +7,7 @@ Captura de Soundsible actualizada: 2026-12-01.
 
 | Archivo local | Repositorio | Ruta de origen | Commit de origen | Dimensiones / uso |
 | --- | --- | --- | --- | --- |
-| `soundsible-icon.png` | [soundsible](https://github.com/Arzuparreta/soundsible) | `branding/logo-app.png` | `da09aa59b07417d04ea20f29f6113dc6aaed3ec6` | Icono |
+| `soundsible-icon.png` | [soundsible](https://github.com/Arzuparreta/soundsible) | `branding/logo-app.png` | `5463ad08cee63eda514ea18ff44a56414edf7223` | 1024 × 1024; icono; revisado 2026-12-06 |
 | `soundsible.webp` | [soundsible](https://github.com/Arzuparreta/soundsible) | `docs/images/screenshots/dark/desktop-now-playing.webp` | `5c6f011f78e626d1eb960497474b7a56cce5e9c2` | 1920 × 1080; revisado 2026-12-06 |
 | `fly-icon.png` | [fly-browser](https://github.com/Arzuparreta/fly-browser) | `docs/public/logo.png` | `89a9f568ab365a0b2c9bd81fea70ae8985ad911a` | Icono |
 | `fly.webp` | [Landing de Fly](https://github.com/Arzuparreta/fly-browser.github.io) | `assets/screens/new-tab.webp` | `12714e670153dd6c58ee1ee95acaa2977364b28b` | 1440 × 900 |
